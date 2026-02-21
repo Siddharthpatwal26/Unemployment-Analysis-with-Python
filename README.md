@@ -36,4 +36,4 @@ python unemployment_analysis.py
 - Covid-19 had a clear economic impact.
 
 ### 👩‍💻 Author
-Siddharth – CodeAlpha Data Science Intern
+Siddharth 
