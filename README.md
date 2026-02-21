@@ -1,4 +1,4 @@
-# 📊 CodeAlpha Internship Project
+# 📊 Project
 ## Unemployment Analysis with Python
 
 ### 📌 Overview
